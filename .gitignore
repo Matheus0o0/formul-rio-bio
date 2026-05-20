@@ -1,0 +1,34 @@
+# ---------- OS ----------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ---------- Editores / IDEs ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------- Logs ----------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---------- Node (caso futuramente use) ----------
+node_modules/
+dist/
+build/
+
+# ---------- Variáveis sensíveis ----------
+.env
+.env.local
+.env.*.local
+
+# ---------- Misc ----------
+*.bak
+*.tmp

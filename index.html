@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Vamos conversar — Captação de Leads</title>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- LEFT -->
+  <aside class="brand">
+    <img src="assets/Head-novos.webp" alt="Bruno Campos e Kaio Amorim" class="brand__photo" />
+
+    <div class="brand__text">
+      <h1 class="brand__headline">
+        Transforme cliques em <span class="brand__highlight">clientes.</span>
+      </h1>
+      <p class="brand__sub">
+        Marketing, tráfego e IA aplicada a vendas. Entenda seu momento e descubra o melhor caminho.
+      </p>
+
+      <div class="brand__logos">
+        <img src="assets/1.png" alt="" />
+        <img src="assets/2.png" alt="" />
+        <img src="assets/3%20%281%29.png" alt="" />
+        <img src="assets/4.png" alt="" />
+        <img src="assets/5.png" alt="" />
+        <img src="assets/6.png" alt="" />
+      </div>
+    </div>
+  </aside>
+
+  <!-- RIGHT -->
+  <section class="form-side">
+
+    <div class="form-top">
+      <button class="back-btn" id="backBtn" aria-label="Voltar" disabled>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+      </button>
+    </div>
+
+    <div class="progress"><div class="progress__bar" id="progressBar"></div></div>
+
+    <div class="form-content">
+      <div class="form-stage">
+
+        <form id="leadForm" novalidate>
+
+          <!-- 1: Nome -->
+          <div class="step active" data-step="1">
+            <div class="step__intro">É um prazer te receber aqui!</div>
+            <h2 class="step__question">Como podemos te chamar?</h2>
+            <div class="field" data-field="nome">
+              <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" autocomplete="name" />
+              <div class="field__error">Por favor, informe seu nome completo.</div>
+            </div>
+          </div>
+
+          <!-- 2: Email -->
+          <div class="step" data-step="2">
+            <div class="step__intro">Para mantermos contato</div>
+            <h2 class="step__question">Qual o seu melhor e-mail?</h2>
+            <div class="field" data-field="email">
+              <input type="email" id="email" name="email" placeholder="voce@exemplo.com" autocomplete="email" />
+              <div class="field__error">Informe um e-mail válido.</div>
+            </div>
+          </div>
+
+          <!-- 3: Telefone -->
+          <div class="step" data-step="3">
+            <div class="step__intro">Falamos por aqui também</div>
+            <h2 class="step__question">Qual o seu WhatsApp?</h2>
+            <div class="field" data-field="telefone">
+              <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" autocomplete="tel" inputmode="numeric" />
+              <div class="field__error">Informe um telefone com DDD.</div>
+            </div>
+          </div>
+
+          <!-- 4: Estado -->
+          <div class="step" data-step="4">
+            <div class="step__intro">Para personalizar o atendimento</div>
+            <h2 class="step__question">De qual estado você é?</h2>
+            <div class="field" data-field="estado">
+              <select id="estado" name="estado">
+                <option value="">Selecione seu estado</option>
+                <option>Acre</option><option>Alagoas</option><option>Amapá</option><option>Amazonas</option>
+                <option>Bahia</option><option>Ceará</option><option>Distrito Federal</option>
+                <option>Espírito Santo</option><option>Goiás</option><option>Maranhão</option>
+                <option>Mato Grosso</option><option>Mato Grosso do Sul</option><option>Minas Gerais</option>
+                <option>Pará</option><option>Paraíba</option><option>Paraná</option>
+                <option>Pernambuco</option><option>Piauí</option><option>Rio de Janeiro</option>
+                <option>Rio Grande do Norte</option><option>Rio Grande do Sul</option><option>Rondônia</option>
+                <option>Roraima</option><option>Santa Catarina</option><option>São Paulo</option>
+                <option>Sergipe</option><option>Tocantins</option>
+                <option>Fora do Brasil</option>
+              </select>
+              <div class="field__error">Selecione um estado.</div>
+            </div>
+          </div>
+
+          <!-- 5: Interesse -->
+          <div class="step" data-step="5">
+            <div class="step__intro">Última pergunta — quase lá!</div>
+            <h2 class="step__question">O que você está procurando?</h2>
+            <div class="field" data-field="interesse">
+              <div class="options" id="optionsInteresse">
+                <button type="button" class="option" data-value="social">
+                  <span class="option__icon"><i class="fa-solid fa-hashtag"></i></span>Social Media
+                </button>
+                <button type="button" class="option" data-value="landing">
+                  <span class="option__icon"><i class="fa-solid fa-rocket"></i></span>Landing Page
+                </button>
+                <button type="button" class="option" data-value="ia">
+                  <span class="option__icon"><i class="fa-solid fa-robot"></i></span>Agente de IA
+                </button>
+                <button type="button" class="option" data-value="outro">
+                  <span class="option__icon"><i class="fa-solid fa-comments"></i></span>Outro / Não sei
+                </button>
+              </div>
+              <input type="hidden" id="interesse" name="interesse" />
+              <div class="field__error" style="margin-top:12px">Selecione uma opção.</div>
+            </div>
+          </div>
+
+          <!-- 6: Sucesso -->
+          <div class="step" data-step="6">
+            <div class="success">
+              <div class="success__icon"><i class="fa-solid fa-check"></i></div>
+              <h2 class="success__title">Recebemos seus dados!</h2>
+              <p class="success__msg">
+                Estamos te direcionando para o próximo passo certo para você.<br/>
+                Se nada abrir em alguns segundos, <a href="#" id="manualLink" class="success__link">clique aqui</a>.
+              </p>
+            </div>
+          </div>
+
+          <div class="actions" id="actionsRow">
+            <button type="button" class="btn-primary" id="nextBtn">
+              Prosseguir
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+
+        </form>
+
+        <div class="testimonial">
+          <div class="testimonial__body">
+            <span class="testimonial__quote">"</span>
+            <span id="testimonialText">Em 90 dias conseguimos triplicar o volume de leads qualificados sem aumentar o orçamento.</span>
+          </div>
+          <div class="testimonial__author" id="testimonialAuthor">Cliente Neo inteligência</div>
+        </div>
+
+        <p class="form-foot">
+          Ao clicar em <strong>PROSSEGUIR</strong> você concorda com os <a href="https://neoautomacoes.online/politica-de-privacidade/" target="_blank" rel="noopener">termos de uso</a> e <a href="https://neoautomacoes.online/politica-de-privacidade/" target="_blank" rel="noopener">política de privacidade</a>.<br/>
+          © 2026 Neo inteligência Empresarial
+        </p>
+
+      </div>
+    </div>
+
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
